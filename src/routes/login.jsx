@@ -35,7 +35,7 @@ const Login = () => {
                     <Button onClick={handleLogin} w='100%' colorScheme='green' fontSize='18px'>Login</Button>
                     <HStack>
                         <Text>Don't have an account?</Text>
-                        <Text onClick={handleNav}>Sign Up</Text>
+                        <Text onClick={handleNav} _hover={{cursor: 'pointer'}}>Sign Up</Text>
                     </HStack>
                     
                 </VStack>
