@@ -1,4 +1,4 @@
-import { Button, Flex, FormControl, FormLabel, Heading, Input, VStack, Text} from "@chakra-ui/react"
+import { Button, Flex, FormControl, FormLabel, Heading, Input, VStack, HStack, Text} from "@chakra-ui/react"
 import { login } from "../api/endpoints"
 import { useState } from "react"
 import { useNavigate } from "react-router-dom"
@@ -20,7 +20,7 @@ const Login = () => {
     }
 
     return (
-        <Flex w='100%' h='calc(100vh - 90px)' justifyContent='center' alignItems='center'>
+        <Flex w='100%' bgGradient="linear(to-b, white, gray.400)" h='calc(100vh - 90px)' justifyContent='center' alignItems='center'>
             <VStack alignItems='start' w='95%' maxW='400px' gap='30px'>
                 <Heading>Login</Heading>
                 <FormControl>
@@ -33,7 +33,11 @@ const Login = () => {
                 </FormControl>
                 <VStack>
                     <Button onClick={handleLogin} w='100%' colorScheme='green' fontSize='18px'>Login</Button>
-                    <Text onClick={handleNav}>Don't have an account? Sign Up</Text>
+                    <HStack>
+                        <Text>Don't have an account?</Text>
+                        <Text onClick={handleNav}>Sign Up</Text>
+                    </HStack>
+                    
                 </VStack>
             </VStack>
         </Flex>

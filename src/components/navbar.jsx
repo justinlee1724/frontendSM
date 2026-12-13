@@ -21,9 +21,9 @@ const Navbar = () => {
     }
 
     return(
-        <Flex w='100vw' h='90px' bg='blue.600' justifyContent='center' alignItems='center'>
+        <Flex w='100vw' h='90px' bg='orange.600' justifyContent='center' alignItems='center'>
           <HStack w='90%' justifyContent='space-between' color='white'>
-            <Text fontSize='24px' fontWeight='bold'>Social Hub</Text>
+            <Text fontSize='24px' fontWeight='bold'>Mi-World</Text>
             <HStack gap='20px'>
               <Text onClick={handleNavigateUser}><IoPersonOutline size='20px'/></Text>
               <Text onClick={(route) => handleNavigate('create/post')}><IoMdAddCircleOutline size='22px'/></Text>
